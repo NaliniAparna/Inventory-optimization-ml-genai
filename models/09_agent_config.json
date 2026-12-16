@@ -1,0 +1,17 @@
+{
+  "module": "Module 9",
+  "model": "gemini-3.1-flash-lite",
+  "tools": [
+    "get_risk_summary",
+    "get_product_risk",
+    "get_product_forecast",
+    "list_products",
+    "get_supplier",
+    "run_order_optimisation",
+    "get_purchase_orders",
+    "search_sops"
+  ],
+  "pause_s": 5.0,
+  "max_steps": 6,
+  "search_method": "bm25"
+}
