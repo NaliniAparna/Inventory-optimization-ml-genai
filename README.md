@@ -119,7 +119,7 @@ docker build -t wdi-planner .
 docker run -p 8501:8501 -e GEMINI_API_KEY=your-key wdi-planner
 ```
 
-Then open http://localhost:8501.
+Then open https://wdi-planner.streamlit.app/
 
 ## Limitations
 
@@ -134,6 +134,6 @@ Smith, J. (2026). *Retail Transactions and Stocks Data* (Version 1) [Data set]. 
 
 ## Author
 
-**Nalini DN**, M.Tech Data Science, RV University, Bengaluru. Capstone project: *AI-Powered Warehouse Decision Intelligence (WDI) Framework Using Machine Learning, Generative AI, Agentic AI and Constrained Optimization.*
+**Nalini DN**, M.Tech Data Science,  PES University, Bengaluru. Capstone project: *AI-Powered Warehouse Decision Intelligence (WDI) Framework Using Machine Learning, Generative AI, Agentic AI and Constrained Optimization.*
 
 Code is released under the MIT License.
