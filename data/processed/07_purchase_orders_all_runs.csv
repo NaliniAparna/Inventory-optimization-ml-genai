@@ -1,0 +1,70 @@
+run_id,supplier,lines,units,value,sourcing_region,lead_time_weeks,min_order_units,order_cost,manager_signoff_required,approval_needed,status
+S0,Vendor 0010,9,58,2459.48,Overseas,4,0,105.0,False,Planner,Pending planner approval
+S0,Vendor 0039,3,14,260.0,Domestic,1,0,125.0,False,Planner,Pending planner approval
+S0,Vendor 0064,3,12,505.94000000000005,Regional,2,6,70.0,False,Planner,Pending planner approval
+S0,Vendor 0106,39,233,3194.3,Overseas,3,12,140.0,False,Planner,Pending planner approval
+S0,Vendor 0134,30,122,9850.470000000001,Domestic,1,0,55.0,True,Planner and manager,Pending planner approval
+S0,Vendor 0165,10,36,904.4,Regional,2,0,95.0,False,Planner,Pending planner approval
+S0,Vendor 0166,36,159,7040.688,Domestic,1,6,45.0,True,Planner and manager,Pending planner approval
+S0,Vendor 0169,33,214,11199.01,Regional,2,6,60.0,True,Planner and manager,Pending planner approval
+S0,Vendor 0260,7,34,578.0,Regional,2,24,115.0,False,Planner,Pending planner approval
+S0-SEV,Vendor 0010,6,39,1727.07,Overseas,4,0,105.0,False,Planner,Pending planner approval
+S0-SEV,Vendor 0064,3,8,347.62,Regional,2,6,70.0,False,Planner,Pending planner approval
+S0-SEV,Vendor 0106,29,143,2084.8,Overseas,3,12,140.0,False,Planner,Pending planner approval
+S0-SEV,Vendor 0134,22,98,8076.09,Domestic,1,0,55.0,True,Planner and manager,Pending planner approval
+S0-SEV,Vendor 0166,19,77,3447.9187,Domestic,1,6,45.0,False,Planner,Pending planner approval
+S0-SEV,Vendor 0169,18,135,7019.14,Regional,2,6,60.0,True,Planner and manager,Pending planner approval
+S1,Vendor 0008,7,26,1216.79,Overseas,3,24,115.0,False,Planner,Pending planner approval
+S1,Vendor 0010,15,109,4554.36,Overseas,4,0,105.0,False,Planner,Pending planner approval
+S1,Vendor 0039,5,23,410.0,Domestic,1,0,125.0,False,Planner,Pending planner approval
+S1,Vendor 0064,3,12,505.94000000000005,Regional,2,6,70.0,False,Planner,Pending planner approval
+S1,Vendor 0106,41,281,3839.8,Overseas,3,12,140.0,False,Planner,Pending planner approval
+S1,Vendor 0134,33,166,13223.48,Domestic,1,0,55.0,True,Planner and manager,Pending planner approval
+S1,Vendor 0165,11,43,1077.0,Regional,2,0,95.0,False,Planner,Pending planner approval
+S1,Vendor 0166,44,221,9828.0772,Domestic,1,6,45.0,True,Planner and manager,Pending planner approval
+S1,Vendor 0169,43,301,15740.244999999999,Regional,2,6,60.0,True,Planner and manager,Pending planner approval
+S1,Vendor 0258,7,28,1207.3100000000002,Regional,2,6,125.0,False,Planner,Pending planner approval
+S1,Vendor 0260,8,45,765.0,Regional,2,24,115.0,False,Planner,Pending planner approval
+S1,Vendor 0262,7,24,1745.51,Overseas,4,24,65.0,False,Planner,Pending planner approval
+S2,Vendor 0010,6,26,1131.75,Overseas,4,0,105.0,False,Planner,Pending planner approval
+S2,Vendor 0064,2,7,277.12,Regional,2,6,70.0,False,Planner,Pending planner approval
+S2,Vendor 0106,35,164,2244.2,Overseas,3,12,140.0,False,Planner,Pending planner approval
+S2,Vendor 0134,24,83,6722.070000000001,Domestic,1,0,55.0,True,Planner and manager,Pending planner approval
+S2,Vendor 0165,6,23,565.0,Regional,2,0,95.0,False,Planner,Pending planner approval
+S2,Vendor 0166,28,100,4275.2788,Domestic,1,6,45.0,False,Planner,Pending planner approval
+S2,Vendor 0169,23,130,6762.06,Regional,2,6,60.0,True,Planner and manager,Pending planner approval
+S2,Vendor 0260,7,28,476.0,Regional,2,24,115.0,False,Planner,Pending planner approval
+S3,Vendor 0008,7,24,1055.22,Overseas,3,24,115.0,False,Planner,Pending planner approval
+S3,Vendor 0010,12,116,4606.26,Overseas,4,0,105.0,False,Planner,Pending planner approval
+S3,Vendor 0039,3,14,260.0,Domestic,1,0,125.0,False,Planner,Pending planner approval
+S3,Vendor 0064,4,18,758.69,Regional,2,6,70.0,False,Planner,Pending planner approval
+S3,Vendor 0106,39,233,3194.3,Overseas,3,12,140.0,False,Planner,Pending planner approval
+S3,Vendor 0134,35,182,14265.710000000001,Domestic,1,0,55.0,True,Planner and manager,Pending planner approval
+S3,Vendor 0165,10,36,904.4,Regional,2,0,95.0,False,Planner,Pending planner approval
+S3,Vendor 0166,43,243,10811.6068,Domestic,1,6,45.0,True,Planner and manager,Pending planner approval
+S3,Vendor 0169,42,344,17944.715,Regional,2,6,60.0,True,Planner and manager,Pending planner approval
+S3,Vendor 0258,8,34,1468.67,Regional,2,6,125.0,False,Planner,Pending planner approval
+S3,Vendor 0260,7,34,578.0,Regional,2,24,115.0,False,Planner,Pending planner approval
+S4,Vendor 0010,9,58,2459.48,Overseas,4,0,105.0,False,Planner,Pending planner approval
+S4,Vendor 0039,3,14,260.0,Domestic,1,0,125.0,False,Planner,Pending planner approval
+S4,Vendor 0064,3,12,505.94000000000005,Regional,2,6,70.0,False,Planner,Pending planner approval
+S4,Vendor 0106,39,233,3194.3,Overseas,3,12,140.0,False,Planner,Pending planner approval
+S4,Vendor 0134,39,198,15375.87,Domestic,1,0,55.0,True,Planner and manager,Pending planner approval
+S4,Vendor 0165,10,36,904.4,Regional,2,0,95.0,False,Planner,Pending planner approval
+S4,Vendor 0166,72,497,22782.8511,Domestic,1,6,45.0,True,Planner and manager,Pending planner approval
+S4,Vendor 0169,43,416,21758.215,Regional,2,6,60.0,True,Planner and manager,Pending planner approval
+S4,Vendor 0260,7,34,578.0,Regional,2,24,115.0,False,Planner,Pending planner approval
+S5,Vendor 0010,9,58,2459.48,Overseas,4,0,105.0,False,Planner,Pending planner approval
+S5,Vendor 0039,3,14,260.0,Domestic,1,0,125.0,False,Planner,Pending planner approval
+S5,Vendor 0064,3,12,505.94000000000005,Regional,2,6,70.0,False,Planner,Pending planner approval
+S5,Vendor 0106,39,233,3194.3,Overseas,3,12,140.0,False,Planner,Pending planner approval
+S5,Vendor 0134,30,122,9850.470000000001,Domestic,1,0,55.0,True,Planner and manager,Pending planner approval
+S5,Vendor 0165,10,36,904.4,Regional,2,0,95.0,False,Planner,Pending planner approval
+S5,Vendor 0166,36,159,7040.688,Domestic,1,6,45.0,True,Planner and manager,Pending planner approval
+S5,Vendor 0169,33,214,11199.01,Regional,2,6,60.0,True,Planner and manager,Pending planner approval
+S5,Vendor 0260,7,34,578.0,Regional,2,24,115.0,False,Planner,Pending planner approval
+S6,Vendor 0010,5,45,1854.8899999999999,Overseas,4,0,105.0,False,Planner,Pending planner approval
+S6,Vendor 0106,33,159,2204.8,Overseas,3,12,140.0,False,Planner,Pending planner approval
+S6,Vendor 0134,27,118,9008.59,Domestic,1,0,55.0,True,Planner and manager,Pending planner approval
+S6,Vendor 0166,29,343,15420.798,Domestic,1,6,45.0,True,Planner and manager,Pending planner approval
+S6,Vendor 0169,19,335,17510.850000000002,Regional,2,6,60.0,True,Planner and manager,Pending planner approval
