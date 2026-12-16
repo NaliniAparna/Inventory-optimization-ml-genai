@@ -1,0 +1,12 @@
+sop_id,title,owner,file,sections,words
+WDI-SOP-00,Weekly planning cycle,Inventory planning lead,WDI-SOP-00_weekly_planning_cycle.md,8,258
+WDI-SOP-01,Reading stock records and stock states,Data analyst,WDI-SOP-01_reading_stock_records_and_stock_states.md,8,286
+WDI-SOP-02,Data quality review,Inventory control,WDI-SOP-02_data_quality_review.md,8,256
+WDI-SOP-03,Using and reviewing the demand forecast,Data analyst,WDI-SOP-03_using_and_reviewing_the_demand_forecast.md,8,287
+WDI-SOP-04,Inventory risk categories and actions,Planner,WDI-SOP-04_inventory_risk_categories_and_actions.md,10,473
+WDI-SOP-05,Calculating order quantities,Planner,WDI-SOP-05_calculating_order_quantities.md,8,244
+WDI-SOP-06,Order optimisation under budget and capacity limits,Planner,WDI-SOP-06_order_optimisation_under_budget_and_capacity_limits.md,9,317
+WDI-SOP-07,Order approval and governance,Inventory planning lead,WDI-SOP-07_order_approval_and_governance.md,8,257
+WDI-SOP-08,Handling excess inventory,Planner and merchandising,WDI-SOP-08_handling_excess_inventory.md,8,181
+WDI-SOP-09,Supplier delays and lead-time changes,Planner,WDI-SOP-09_supplier_delays_and_lead_time_changes.md,8,212
+WDI-SOP-10,Synthetic data and use of the AI assistant,Inventory planning lead,WDI-SOP-10_synthetic_data_and_use_of_the_ai_assistant.md,8,261
