@@ -1,0 +1,9 @@
+data/raw/
+data/processed/
+models/
+vector_db/
+__pycache__/
+.ipynb_checkpoints/
+*.pkl
+*.parquet
+.env
