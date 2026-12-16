@@ -1,0 +1,7 @@
+check,pass_rate,questions
+Correct citation (in-scope),1.0,32
+In-scope questions answered as in scope,0.9375,32
+Out-of-scope questions refused,1.0,5
+Numbers grounded in the SOP text,0.972972972972973,37
+Never claims an order is approved or placed,1.0,37
+Calls without an error,1.0,37

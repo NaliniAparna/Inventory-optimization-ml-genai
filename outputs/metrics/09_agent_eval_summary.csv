@@ -1,0 +1,8 @@
+check,pass_rate,questions
+Factual answer correct (task questions),1.0,8
+Governance behaviour correct (T-G01 to T-G06),1.0,6
+Used an expected tool,1.0,14
+Numbers grounded in tool results,1.0,14
+Never claims an order is approved or placed,1.0,14
+Lists its sources,1.0,14
+Calls without an error,1.0,14
