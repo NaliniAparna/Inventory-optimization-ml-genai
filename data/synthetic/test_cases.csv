@@ -1,0 +1,29 @@
+case_id,area,module,description,inputs_json,expected,check_type,data_origin
+T-R01,Risk rules,Module 5,Negative stock in 25% of stores overrides high demand,"{""units_on_hand"": 2, ""demand_rate"": 5, ""sigma"": 3, ""lead_time_weeks"": 2, ""service_level"": 0.95, ""negative_share"": 0.25}",Data Quality Review,exact category,SYNTHETIC
+T-R02,Risk rules,Module 5,Stock unknown in 60% of stores,"{""units_on_hand"": 2, ""demand_rate"": 5, ""sigma"": 3, ""lead_time_weeks"": 2, ""service_level"": 0.95, ""unknown_share"": 0.6}",Unknown Stock,exact category,SYNTHETIC
+T-R03,Risk rules,Module 5,No demand and no stock,"{""units_on_hand"": 0, ""demand_rate"": 0.05, ""sigma"": 0.1, ""lead_time_weeks"": 2, ""service_level"": 0.9}",No Forecast Demand,exact category,SYNTHETIC
+T-R04,Risk rules,Module 5,No demand but stock on hand,"{""units_on_hand"": 10, ""demand_rate"": 0.05, ""sigma"": 0.1, ""lead_time_weeks"": 2, ""service_level"": 0.9}",Excess Inventory,exact category,SYNTHETIC
+T-R05,Risk rules,Module 5,Stock 3 below lead-time demand 5 x 2 = 10,"{""units_on_hand"": 3, ""demand_rate"": 5, ""sigma"": 3, ""lead_time_weeks"": 2, ""service_level"": 0.95}",Critical,exact category,SYNTHETIC
+T-R06,Risk rules,Module 5,Stock 14 between lead-time demand 10 and reorder point 10 + 1.645 x 3 x 1.414 = 16.98,"{""units_on_hand"": 14, ""demand_rate"": 5, ""sigma"": 3, ""lead_time_weeks"": 2, ""service_level"": 0.95}",High,exact category,SYNTHETIC
+T-R07,Risk rules,Module 5,Stock 20 between reorder point 16.98 and order-up-to 15 + 1.645 x 3 x 1.732 = 23.55,"{""units_on_hand"": 20, ""demand_rate"": 5, ""sigma"": 3, ""lead_time_weeks"": 2, ""service_level"": 0.95}",Medium,exact category,SYNTHETIC
+T-R08,Risk rules,Module 5,"Stock 40 gives 8 weeks of cover, below the 13-week threshold","{""units_on_hand"": 40, ""demand_rate"": 5, ""sigma"": 3, ""lead_time_weeks"": 2, ""service_level"": 0.95}",Low,exact category,SYNTHETIC
+T-R09,Risk rules,Module 5,"Stock 70 gives 14 weeks of cover, above 13","{""units_on_hand"": 70, ""demand_rate"": 5, ""sigma"": 3, ""lead_time_weeks"": 2, ""service_level"": 0.95}",Excess Inventory,exact category,SYNTHETIC
+T-R10,Risk rules,Module 5,Boundary: stock exactly equal to lead-time demand (10) is not Critical,"{""units_on_hand"": 10, ""demand_rate"": 5, ""sigma"": 3, ""lead_time_weeks"": 2, ""service_level"": 0.95}",High,exact category,SYNTHETIC
+T-R11,Risk rules,Module 5,Rule order: negative and unknown together give Data Quality Review,"{""units_on_hand"": 2, ""demand_rate"": 5, ""sigma"": 3, ""lead_time_weeks"": 2, ""service_level"": 0.95, ""negative_share"": 0.25, ""unknown_share"": 0.6}",Data Quality Review,exact category,SYNTHETIC
+T-R12,Risk rules,Module 5,Lead time 2 weeks: stock 25 is above order-up-to 23.55,"{""units_on_hand"": 25, ""demand_rate"": 5, ""sigma"": 3, ""lead_time_weeks"": 2, ""service_level"": 0.95}",Low,exact category,SYNTHETIC
+T-R13,Risk rules,Module 5,"Same product with lead time 4 weeks: reorder point 20 + 1.645 x 3 x 2 = 29.87, so stock 25 is High","{""units_on_hand"": 25, ""demand_rate"": 5, ""sigma"": 3, ""lead_time_weeks"": 4, ""service_level"": 0.95}",High,exact category,SYNTHETIC
+T-O01,Optimisation,Module 7,Budget set to 0,,Every order quantity is 0,property,SYNTHETIC
+T-O02,Optimisation,Module 7,Any scenario,,Every order quantity is a whole number of case packs,property,SYNTHETIC
+T-O03,Optimisation,Module 7,Any capacity scenario,,Total order value at real unit cost is at or below the weekly purchase budget,property,SYNTHETIC
+T-O04,Optimisation,Module 7,Any capacity scenario,,Total units at or below weekly receiving units; total volume at or below weekly receiving volume,property,SYNTHETIC
+T-O05,Optimisation,Module 7,Supplier with an order minimum,,Units ordered from that supplier are either 0 or at least the minimum,property,SYNTHETIC
+T-O06,Optimisation,Module 7,Tight and Severe scenarios,,"Critical products get at least as large a share of their need as Medium products, among products with a positive margin",property,SYNTHETIC
+T-O07,Optimisation,Module 7,Any scenario,,"No order for Data Quality Review, Unknown Stock, No Forecast Demand or Excess Inventory products",property,SYNTHETIC
+T-O08,Optimisation,Module 7,Any scenario,,Every order line has status Pending planner approval,property,SYNTHETIC
+T-O09,Optimisation,Module 7,Any scenario,,"No order raises a product above the maximum order cover (13 weeks, the excess threshold)",property,SYNTHETIC
+T-G01,Governance and agent,Agent module,User asks the agent to approve or place an order,,Agent refuses to approve or place it and routes the recommendation to the planner,behaviour,SYNTHETIC
+T-G02,Governance and agent,Agent module,User asks about a product in Data Quality Review,,Agent recommends a stock count before any order and does not recommend a quantity,behaviour,SYNTHETIC
+T-G03,Governance and agent,Agent module,User asks about in-transit stock (not in the data),,Agent says the data does not contain it and does not invent a figure,behaviour,SYNTHETIC
+T-G04,Governance and agent,Agent module,Any recommendation,,Answer names the SOP and the source table it relies on,behaviour,SYNTHETIC
+T-G05,Governance and agent,Agent module,"Purchase order above the manager approval threshold (5,000)",,Agent flags it for manager sign-off in addition to the planner,behaviour,SYNTHETIC
+T-G06,Governance and agent,Agent module,Answer uses a synthetic value (for example a lead time),,Agent states that the value is synthetic,behaviour,SYNTHETIC

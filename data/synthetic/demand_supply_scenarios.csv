@@ -1,0 +1,8 @@
+scenario_id,name,description,demand_scope,demand_target,demand_multiplier,lead_time_scope,lead_time_target,lead_time_add_weeks,capacity_scenario,data_origin
+S0,Base,No change to demand or supply,all,,1.0,none,,0,Base,SYNTHETIC
+S1,Demand up 20%,All demand 20% higher than forecast,all,,1.2,none,,0,Base,SYNTHETIC
+S2,Demand down 20%,All demand 20% lower than forecast,all,,0.8,none,,0,Base,SYNTHETIC
+S3,Back-to-school surge,Scholar Footwear demand 30% higher,division,Scholar Footwear,1.3,none,,0,Base,SYNTHETIC
+S4,Supplier disruption,Three largest suppliers deliver 2 weeks later,all,,1.0,supplier,Vendor 0166;Vendor 0134;Vendor 0169,2,Base,SYNTHETIC
+S5,Tight limits,"Base demand, Tight capacity and budget",all,,1.0,none,,0,Tight,SYNTHETIC
+S6,Combined stress,S3 and S4 together under Tight capacity,division,Scholar Footwear,1.3,supplier,Vendor 0166;Vendor 0134;Vendor 0169,2,Tight,SYNTHETIC

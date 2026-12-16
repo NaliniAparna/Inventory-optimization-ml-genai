@@ -1,0 +1,4 @@
+capacity_scenario,weekly_receiving_units,weekly_receiving_volume_m3,weekly_purchase_budget,max_po_lines_per_week,basis,data_origin
+Base,2000,24.0,92000,400,Sized to a quiet week of real trading (25th percentile),SYNTHETIC
+Tight,1000,12.0,46000,200,Half of Base: peak congestion or cash squeeze,SYNTHETIC
+Severe,500,6.0,23000,100,A quarter of Base: stress test,SYNTHETIC

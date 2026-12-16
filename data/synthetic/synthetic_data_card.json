@@ -1,0 +1,124 @@
+{
+  "title": "WDI synthetic business data",
+  "module": "Module 6",
+  "master_seed": 42,
+  "child_seeds": [
+    "supplier_master",
+    "product_ordering_params"
+  ],
+  "label_column": "data_origin",
+  "label_values": [
+    "SYNTHETIC",
+    "POLICY"
+  ],
+  "statement": "All files in data/synthetic are synthetic or policy assumptions. They never replace real sales, stock, cost or price data. Results that depend on them are scenario results under stated assumptions.",
+  "files": {
+    "supplier_master": {
+      "rows": 30,
+      "columns": [
+        "supplier",
+        "sourcing_region",
+        "lead_time_weeks",
+        "lead_time_sd_weeks",
+        "on_time_rate",
+        "fill_rate",
+        "min_order_units",
+        "order_cost",
+        "payment_terms_days",
+        "data_origin"
+      ],
+      "content_md5": "53f58da2be2148013f348b97d6a4e696",
+      "notes": "One row per real supplier. Region, lead time, variability, on-time rate, fill rate, order minimum, order cost, payment terms."
+    },
+    "supplier_lead_times": {
+      "rows": 30,
+      "columns": [
+        "supplier",
+        "lead_time_weeks",
+        "lead_time_sd_weeks",
+        "sourcing_region",
+        "data_origin"
+      ],
+      "content_md5": "7989c22252f0de3c4ac2cbee2bccb62f",
+      "notes": "Subset of supplier_master read by Module 5 (columns supplier, lead_time_weeks)."
+    },
+    "product_ordering_params": {
+      "rows": 2326,
+      "columns": [
+        "product",
+        "supplier",
+        "division",
+        "case_pack_units",
+        "unit_volume_m3",
+        "data_origin"
+      ],
+      "content_md5": "677cadb7afb92e1bb8979a4fae2ca7d5",
+      "notes": "One row per real product. Case pack and unit volume. No cost or price: those stay real."
+    },
+    "warehouse_capacity_scenarios": {
+      "rows": 3,
+      "columns": [
+        "capacity_scenario",
+        "weekly_receiving_units",
+        "weekly_receiving_volume_m3",
+        "weekly_purchase_budget",
+        "max_po_lines_per_week",
+        "basis",
+        "data_origin"
+      ],
+      "content_md5": "31b0c452b6ecfd395d0da0d54d1540f0",
+      "notes": "Base / Tight / Severe weekly receiving units, volume, purchase budget and PO lines. Base sized from real weekly sales (25th percentile)."
+    },
+    "inventory_policies": {
+      "rows": 16,
+      "columns": [
+        "parameter",
+        "value",
+        "unit",
+        "area",
+        "source",
+        "meaning",
+        "data_origin"
+      ],
+      "content_md5": "fe6949dc98c3d895b814986263d13e72",
+      "notes": "Policy values. data_origin POLICY = choice already made in Module 5; SYNTHETIC = new assumption."
+    },
+    "demand_supply_scenarios": {
+      "rows": 7,
+      "columns": [
+        "scenario_id",
+        "name",
+        "description",
+        "demand_scope",
+        "demand_target",
+        "demand_multiplier",
+        "lead_time_scope",
+        "lead_time_target",
+        "lead_time_add_weeks",
+        "capacity_scenario",
+        "data_origin"
+      ],
+      "content_md5": "c615fbaf2fa9d766a6755044011c2a23",
+      "notes": "Deterministic what-if rules for demand multipliers, lead-time delays and capacity scenario."
+    },
+    "test_cases": {
+      "rows": 28,
+      "columns": [
+        "case_id",
+        "area",
+        "module",
+        "description",
+        "inputs_json",
+        "expected",
+        "check_type",
+        "data_origin"
+      ],
+      "content_md5": "9c9b68523e280547bad6eecd675f6a13",
+      "notes": "Risk-rule cases with exact expected answers; optimisation properties; governance and agent behaviours."
+    }
+  },
+  "raw_files_md5": {
+    "retail_inventory_ml_apl.csv": "241bc3669a84899557e69cae35d8487b",
+    "retail_sales_ml_apl.csv": "993300a6e696cd5c1cc1ccefe8e01873"
+  }
+}

@@ -1,0 +1,17 @@
+parameter,value,unit,area,source,meaning,data_origin
+review_period_weeks,1,weeks,Replenishment,policy choice (Module 5),Orders are reviewed once a week,POLICY
+default_lead_time_weeks,2,weeks,Replenishment,policy choice (Module 5),Used only if a supplier has no lead time,POLICY
+service_level_A,0.95,probability,Replenishment,policy choice (Module 5),"Target chance of not running out, A items",POLICY
+service_level_B,0.9,probability,Replenishment,policy choice (Module 5),"Target chance of not running out, B items",POLICY
+service_level_C,0.85,probability,Replenishment,policy choice (Module 5),"Target chance of not running out, C items",POLICY
+service_level_other,0.9,probability,Replenishment,policy choice (Module 5),Products with no ABC class (new launches),POLICY
+excess_threshold_weeks,13,weeks of cover,Risk,policy choice (Module 5),"Above this, stock is Excess Inventory",POLICY
+min_demand_rate,0.1,units per week,Risk,policy choice (Module 5),"Below this, demand is treated as none",POLICY
+dq_negative_share,0.2,share of stores,Data quality,policy choice (Module 5),Negative stock in this share of stores sends the product to Data Quality Review,POLICY
+unknown_stock_share,0.5,share of stores,Data quality,policy choice (Module 5),Unknown stock in more than this share sends the product to Unknown Stock,POLICY
+holding_cost_rate_annual,0.25,share of unit cost per year,Cost,synthetic assumption (Module 6),Cost of keeping one unit in stock for a year,SYNTHETIC
+max_order_cover_weeks,13,weeks of cover,Replenishment,policy choice (same as excess threshold),An order may never push a product into Excess Inventory,POLICY
+expedite_cost_premium,0.15,share of unit cost,Cost,synthetic assumption (Module 6),Extra cost per unit to expedite,SYNTHETIC
+expedite_lead_time_reduction_weeks,1,weeks,Replenishment,synthetic assumption (Module 6),Lead time saved by expediting (never below 1 week),SYNTHETIC
+manager_approval_value_threshold,5000,currency per purchase order,Governance,synthetic assumption (Module 6),Orders above this value need manager sign-off as well as the planner,SYNTHETIC
+auto_approval_allowed,False,flag,Governance,project rule,No order is ever approved or placed by the system,POLICY
